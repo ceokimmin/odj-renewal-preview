@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>오늘도자동 자료모음 — 매일 따라 하는 AI 실습과 소식</title>
+<meta name="description" content="매일 아침, 따라 하기만 하면 되는 AI 실습과 소식. 프롬프트를 복사해 붙여 넣는 실습, 쓰레드·인스타 자료, AI 소식과 실제 업무 사례를 매일 공개해요.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="canonical" href="https://macmini.tailbd6f9c.ts.net/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="오늘도자동 자료모음">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="오늘도자동 자료모음 — 매일 따라 하는 AI 실습과 소식">
+<meta property="og:description" content="매일 아침, 따라 하기만 하면 되는 AI 실습과 소식. 프롬프트를 복사해 붙여 넣는 실습, 쓰레드·인스타 자료, AI 소식과 실제 업무 사례를 매일 공개해요.">
+<meta property="og:url" content="https://macmini.tailbd6f9c.ts.net/">
+<meta property="og:image" content="https://macmini.tailbd6f9c.ts.net/assets/logo-256.png">
+<meta property="og:image:width" content="256">
+<meta property="og:image:height" content="256">
+<meta property="og:image:alt" content="오늘도자동 로고">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="icon" href="/odj-renewal-preview/site/assets/logo-64.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/odj-renewal-preview/site/assets/logo-256.png">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="/odj-renewal-preview/site/assets/site.css">
+<script src="/odj-renewal-preview/site/assets/site.js" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "오늘도자동 자료모음", "url": "https://macmini.tailbd6f9c.ts.net/", "inLanguage": "ko", "potentialAction": {"@type": "SearchAction", "target": "https://macmini.tailbd6f9c.ts.net/archive?q={search_term_string}", "query-input": "required name=search_term_string"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<!-- ===== 공통: 상단 바 (header) ===== -->
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="/odj-renewal-preview/site/" aria-label="오늘도자동 자료모음 홈"><img src="/odj-renewal-preview/site/assets/logo-64.png" srcset="/assets/logo-64.png 1x, /assets/logo-128.png 2x" alt="" width="32" height="32"><span><b>오늘도자동</b><small>자료모음</small></span></a>
+    <nav class="gnb" aria-label="주 메뉴">
+      <ul><li><a href="/odj-renewal-preview/site/" aria-current="page">오늘</a></li><li><a href="/odj-renewal-preview/site/follow">따라 하기</a></li><li><a href="/odj-renewal-preview/site/practice">자료모음</a></li><li><a href="/odj-renewal-preview/site/news">소식·사례</a></li><li><a href="/odj-renewal-preview/site/archive">보관함</a></li></ul>
+    </nav>
+    <button class="icon-btn" type="button" id="search-toggle" aria-label="자료 찾기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+    <!-- 노래 버튼: 기존 #daily-persist .song-dock 자리. 기본 꺼짐, 자동 재생 없음. 기존 audio 연결은 site.js initSong() 주석 참고 -->
+    <button class="icon-btn song-dock" type="button" aria-pressed="false" aria-label="노래 켜기 (지금 꺼짐)" title="노래 켜기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/><path class="wave" d="M2 4l3 3" stroke="#7a5a00"/></svg></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<!-- ===== 페이지 본문 시작 ===== -->
+  <!-- 1. 첫 화면: 한 줄 정의 + 검색 + 오늘의 따라 하기 -->
+  <section class="hero" aria-labelledby="h-hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <p class="stamp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="5" fill="#f6b21b"/><g stroke="#f6b21b" stroke-width="2" stroke-linecap="round"><path d="M12 3v2M4.9 6.9l1.4 1.4M19.1 6.9l-1.4 1.4M2 13h2M20 13h2"/></g><path d="M3 18h18" stroke="#152a4f" stroke-width="2" stroke-linecap="round"/></svg><span>12월 3일 목요일 · 13:01 기준</span></p>
+          <h1 id="h-hero">매일 아침, <span class="mark">따라 하기만</span> 하면 되는 AI 실습과 소식</h1>
+          <p class="lead">프롬프트를 복사해 AI 대화창에 붙여 넣으면 끝이에요. AI를 처음 쓰는 분도 오늘 하나 해 볼 수 있어요.</p>
+          <form class="search" role="search" action="/odj-renewal-preview/site/archive" method="get">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <label class="sr" for="q">자료 찾기</label>
+      <input id="q" name="q" type="search" placeholder="예: 엑셀, 회의록, 이미지" value="" autocomplete="off" enterkeyhint="search">
+      <button class="btn btn-primary" type="submit">찾기</button>
+    </form>
+          <div class="chips" role="group" aria-label="많이 찾는 분야">
+            <span>분야로 보기</span>
+            <a class="chip" href="/odj-renewal-preview/site/archive?topic=automation">업무자동화</a>
+            <a class="chip" href="/odj-renewal-preview/site/archive?topic=writing">글쓰기·문서</a>
+            <a class="chip" href="/odj-renewal-preview/site/archive?topic=design">이미지·디자인</a>
+            <a class="chip" href="/odj-renewal-preview/site/archive?topic=marketing">마케팅·SNS</a>
+          </div>
+        </div>
+
+        <article class="follow rv" aria-labelledby="h-follow">
+          <p class="eyebrow"><span class="badge b-follow">오늘의 따라 하기</span><span>12월 3일 · 09:00 공개</span></p>
+          <h2 id="h-follow">Claude Code에서 대화 자동 압축 설정 확인하기</h2>
+          <ol class="steps" aria-label="따라 하는 방법">
+            <li>글을 열고 오늘 실습을 골라요.</li>
+            <li>글 속 프롬프트를 복사해요.</li>
+            <li>AI 대화창에 붙여 넣고 결과를 확인해요.</li>
+          </ol>
+          <div class="actions">
+            <a class="btn btn-primary" href="/odj-renewal-preview/site/follow/2026-12-03#lesson-01">오늘 실습 시작하기</a>
+            <a class="text-link" href="/odj-renewal-preview/site/follow/archive">지난 실습 보기</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- 오늘 공개 현황 띠 (서버가 공개 판단 결과로 그림) -->
+      <div class="status">
+        <strong>오늘 3/6 공개</strong>
+        <span class="dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+        <span class="next">다음 공개 <b>14:30 쓰레드 4번</b> · 1시간 29분 뒤</span>
+        <a href="#timetable">시간표 보기</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. 나에게 맞는 시작점 -->
+  <section class="sec" aria-labelledby="h-paths">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-paths">어디서 시작할까요?</h2>
+        <p>지금 나에게 맞는 곳을 하나만 골라 보세요.</p>
+      </div>
+      <div class="paths">
+        <a class="path rv" href="/odj-renewal-preview/site/follow"><small>처음이라면</small><strong>AI가 처음이에요</strong><p>복사해서 붙여 넣기만 하면 되는 실습부터 해 봐요.</p><span class="to">따라 하기로 가기</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="path rv" href="/odj-renewal-preview/site/cases"><small>일에 붙이고 싶다면</small><strong>업무에 써 보고 싶어요</strong><p>학교·회사가 AI로 일하는 실제 사례와, 우리도 따라 해 보는 방법.</p><span class="to">업무 사례로 가기</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="path rv" href="/odj-renewal-preview/site/news"><small>바쁘다면</small><strong>소식만 골라 볼래요</strong><p>매일 아침 정리되는 AI 소식을 짧게 읽어요.</p><span class="to">AI 소식으로 가기</span><span class="go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 오늘 공개 시간표 -->
+  <section class="sec" id="timetable" aria-labelledby="h-time">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-time">오늘 공개 시간표</h2>
+        <div class="legend" aria-hidden="true">
+          <span><i class="lg-done"></i>공개됨</span><span><i class="lg-next"></i>다음 공개</span><span><i class="lg-wait"></i>공개 예정</span>
+        </div>
+        <p>쓰레드 자료가 하루 6번 공개돼요. 지난 시간의 글은 바로 읽을 수 있어요.</p>
+      </div>
+      <div class="timeline rv" data-timeline data-now-min="781">
+        <div class="rail" aria-hidden="true"><div class="rail-fill"></div></div>
+        <div class="sun-now" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="9" fill="#f6b21b" stroke="#fff" stroke-width="3"/></svg>
+          <span>지금 13:01</span>
+        </div>
+        <ol class="slots">
+          <li class="slot is-done" data-time="08:40">
+            <time datetime="2026-12-03T08:40+09:00">08:40</time>
+            <div class="body"><div class="meta"><span class="no">쓰레드 1번</span><span class="badge b-done">공개됨</span></div>
+              <a class="title" href="/odj-renewal-preview/site/read/2026-12-03/practice-316b4a0996d6a14b">와 30초가 안 끊기네</a></div>
+          </li>
+          <li class="slot is-done" data-time="10:20">
+            <time datetime="2026-12-03T10:20+09:00">10:20</time>
+            <div class="body"><div class="meta"><span class="no">쓰레드 2번</span><span class="badge b-done">공개됨</span></div>
+              <a class="title" href="/odj-renewal-preview/site/read/2026-12-03/practice-93a00e817c7cef3c">와 신발이 포스터를 뚫었네</a></div>
+          </li>
+          <li class="slot is-done" data-time="11:50">
+            <time datetime="2026-12-03T11:50+09:00">11:50</time>
+            <div class="body"><div class="meta"><span class="no">쓰레드 3번</span><span class="badge b-done">공개됨</span></div>
+              <a class="title" href="/odj-renewal-preview/site/read/2026-12-03/practice-0cbbf4df8228ceb0">와 아래 사진만 동화가 됐네</a></div>
+          </li>
+          <li class="slot is-next" data-time="14:30">
+            <time datetime="2026-12-03T14:30+09:00">14:30</time>
+            <div class="body"><div class="meta"><span class="no">쓰레드 4번</span><span class="badge b-next">다음 공개</span></div>
+              <span class="wait-text">1시간 29분 뒤 공개돼요</span></div>
+          </li>
+          <li class="slot is-wait" data-time="16:10">
+            <time datetime="2026-12-03T16:10+09:00">16:10</time>
+            <div class="body"><div class="meta"><span class="no">쓰레드 5번</span><span class="badge b-wait">공개 예정</span></div>
+              <span class="wait-text">아직 준비 중이에요</span></div>
+          </li>
+          <li class="slot is-wait" data-time="18:00">
+            <time datetime="2026-12-03T18:00+09:00">18:00</time>
+            <div class="body"><div class="meta"><span class="no">쓰레드 6번</span><span class="badge b-wait">공개 예정</span></div>
+              <span class="wait-text">아직 준비 중이에요</span></div>
+          </li>
+        </ol>
+      </div>
+      <p class="daily"><span>매일 함께 공개돼요</span><span><b>07:25</b> 이후 AI 소식</span><span><b>09:00</b> 따라 하기</span><span><b>그때그때</b> 인스타 자료</span></p>
+
+      <div class="sec-head" style="margin-top:28px">
+        <h2 class="sm" id="h-insta">오늘의 인스타 자료</h2>
+        <a class="more" href="/odj-renewal-preview/site/instagram">모두 보기</a>
+      </div>
+      <ul class="rows rv" aria-labelledby="h-insta">
+        <li><a class="row" href="/odj-renewal-preview/site/instagram/cardnews#ig-2026-12-03-2"><span class="t">경쟁 광고 찾는 순서</span><span class="badge b-type">카드뉴스</span></a></li><li><a class="row" href="/odj-renewal-preview/site/instagram/reels#ig-2026-12-03-2"><span class="t">일손 부족하다면? AI 직원 팀 꾸리는 법</span><span class="badge b-type">릴스</span></a></li><li><a class="row" href="/odj-renewal-preview/site/instagram/cardnews#ig-2026-12-03-1"><span class="t">같은 기억 만드는 법</span><span class="badge b-type">카드뉴스</span></a></li><li><a class="row" href="/odj-renewal-preview/site/instagram/reels#ig-2026-12-03-1"><span class="t">데이터 복붙 지옥 끝 클로드로 뽑아오는 법</span><span class="badge b-type">릴스</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 4. 소식 + 사례 -->
+  <section class="sec" aria-label="AI 소식과 업무 사례">
+    <div class="wrap split">
+      <div>
+        <div class="sec-head">
+          <h2 id="h-news">오늘의 AI 소식</h2>
+          <a class="more" href="/odj-renewal-preview/site/news">소식 모두 보기</a>
+        </div>
+        <div class="news-box rv">
+          <p class="eyebrow"><span class="badge b-today">오늘</span><span>12월 3일 · 07:25 이후 공개</span></p>
+          <ol class="rows" aria-labelledby="h-news">
+            <li><a class="row" href="/odj-renewal-preview/site/read/2026-12-03/news#story-1"><span class="n">1</span><span class="t">구글, Gemini 4 실시간 음성 대화·통역 모델 공개</span></a></li><li><a class="row" href="/odj-renewal-preview/site/read/2026-12-03/news#story-2"><span class="n">2</span><span class="t">AWS, AI 에이전트용 Aurora 데이터베이스 분기 공개</span></a></li><li><a class="row" href="/odj-renewal-preview/site/read/2026-12-03/news#story-3"><span class="n">3</span><span class="t">AWS, 장애 조사 도구를 AWS Ops Agent로 확대</span></a></li>
+          </ol>
+        </div>
+      </div>
+      <div>
+        <div class="sec-head">
+          <h2 id="h-cases">업무 사례</h2>
+          <a class="more" href="/odj-renewal-preview/site/cases">사례 모두 보기</a>
+        </div>
+        <ul class="cards">
+          <li><a class="card" href="/odj-renewal-preview/site/cases/domestic/2026-12-03"><span class="eyebrow"><span class="badge b-type">국내 사례</span><time datetime="2026-12-03">12월 3일</time></span><h3>학교 예산표에서 집행률을 한눈에 비교하기</h3><p>경기도교육청은 12월 2일 인공지능 행정혁신 연수에서 고양 백석고등학교의 사례를 소개했어요. 백석고는 연수에서 배운 기술을 학교 행정에 적용해 ‘학교예산 집행실적 자동 분석기’를 만들고 지역 내…</p><span class="foot">사례 읽고 따라 해 보기</span></a></li>
+          <li><a class="card" href="/odj-renewal-preview/site/cases/overseas/2026-12-03"><span class="eyebrow"><span class="badge b-type">해외 사례</span><time datetime="2026-12-03">12월 3일</time></span><h3>상담 녹취에서 필수 안내가 빠진 통화 찾기</h3><p>인도 클라우드 구축사 Rapyder는 한국 시간 12월 2일, 인도 핀테크의 상담 품질 검수 사례를 공개했어요. 이 회사는 사람이 일부 통화만 골라 듣던 방식에서 영어·힌디어 등 5개 언어로 된…</p><span class="foot">사례 읽고 따라 해 보기</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 추천 도구 -->
+  <section class="sec" aria-labelledby="h-tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-tools">추천 도구</h2>
+        <a class="more" href="/odj-renewal-preview/site/github">도구 모두 보기</a>
+        <p>깃허브에서 직접 골라 둔 저장소예요.</p>
+      </div>
+      <div class="tools">
+        <a class="tool rv" href="/odj-renewal-preview/site/github#repo-playwright"><span class="badge b-type">웹·앱 자동화</span><code>microsoft/playwright</code><p>웹 화면을 자동으로 열고 입력·클릭을 재현해 사이트 동작을 검증</p></a><a class="tool rv" href="/odj-renewal-preview/site/github#repo-kordoc"><span class="badge b-type">리서치·문서</span><code>chrisryugj/kordoc</code><p>한글 문서와 PDF·스캔을 AI가 읽기 쉬운 형태로 변환</p></a><a class="tool rv" href="/odj-renewal-preview/site/github#repo-prompt-eng-interactive-tutorial"><span class="badge b-type">프롬프트·AI 작업관리</span><code>anthropics/prompt-eng-interactive-tutorial</code><p>예제를 따라 프롬프트 작성과 개선 연습</p></a>
+      </div>
+      <p class="note">이용 조건은 저장소마다 달라요. 쓰기 전에 각 저장소의 안내를 확인해 주세요.</p>
+    </div>
+  </section>
+<!-- ===== 페이지 본문 끝 ===== -->
+</main>
+
+<!-- ===== 공통: 푸터 (footer) ===== -->
+<footer class="foot-site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <p class="foot-brand"><img src="/odj-renewal-preview/site/assets/logo-128.png" alt="" width="36" height="36" loading="lazy" decoding="async">오늘도자동 자료모음</p>
+        <p>AI를 처음 써 보는 분과 업무에 AI를 붙이려는 분을 위해, 따라 할 수 있는 AI 실습, 쓰레드·인스타 자료, AI 소식과 실제 업무 사례를 매일 정리해 공개해요.</p>
+        <p style="margin-top:8px">공개된 자료만 보여 드려요.</p>
+        <button class="song-foot song-dock" type="button" aria-pressed="false">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>
+          <span data-song-label>오늘도자동 노래 켜기</span>
+        </button>
+      </div>
+      <div>
+        <h2>매일 공개 시간표</h2>
+        <dl class="timetable">
+          <div><dt>AI 소식</dt><dd>07:25 이후</dd></div>
+          <div><dt>따라 하기</dt><dd>09:00</dd></div>
+          <div><dt>쓰레드 자료</dt><dd>08:40 · 10:20 · 11:50 · 14:30 · 16:10 · 18:00</dd></div>
+          <div><dt>인스타 자료</dt><dd>자료마다 달라요</dd></div>
+          <div><dt>업무 사례</dt><dd>국내·해외 하루 1건씩</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2>더 보기</h2>
+        <nav class="foot-links" aria-label="푸터 메뉴">
+          <a href="/odj-renewal-preview/site/intro">소개</a><a href="/odj-renewal-preview/site/archive">보관함</a><a href="/odj-renewal-preview/site/follow/archive">지난 실습</a><a href="/odj-renewal-preview/site/github">추천 도구</a>
+        </nav>
+        <p style="margin-top:12px">문의: (연락 방법 확정 후 기입)</p>
+      </div>
+    </div>
+    <p class="copy"><span>© 2026 오늘도자동</span><span>A단계 정적 작업본 · 콘텐츠는 12월 3일 13시 운영 사이트 기준</span></p>
+  </div>
+</footer>
+
+<!-- ===== 공통: 하단 탭 바 (959px 이하) ===== -->
+<nav class="tabbar" aria-label="주 메뉴 (하단)">
+  <ul><li><a href="/odj-renewal-preview/site/" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M7 17a5 5 0 0 1 10 0"/><path d="M3 17h18M12 5v3M5.6 8.6l1.8 1.8M18.4 8.6l-1.8 1.8M3 21h18"/></svg>오늘</a></li><li><a href="/odj-renewal-preview/site/follow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="m8 12 2.5 2.5L16 9"/></svg>따라 하기</a></li><li><a href="/odj-renewal-preview/site/practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="3" width="7.5" height="7.5" rx="2"/><rect x="3" y="13.5" width="7.5" height="7.5" rx="2"/><rect x="13.5" y="13.5" width="7.5" height="7.5" rx="2"/></svg>자료모음</a></li><li><a href="/odj-renewal-preview/site/news"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M8 9h5M8 13h5"/></svg>소식·사례</a></li><li><a href="/odj-renewal-preview/site/archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V9M10 13h4"/></svg>보관함</a></li></ul>
+</nav>
+
+<!-- 화면낭독기 안내(복사·필터·노래 결과) -->
+<p id="live-status" class="sr" role="status" aria-live="polite"></p>
+</body>
+</html>
